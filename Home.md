@@ -19,4 +19,6 @@ To get started, [download the source on GitHub](https://github.com/imagin-tech/C
 > 1. Run the command `Install-Package Imagin.Core.Color -Version *.0.0`.
 
 # Usage
-Reference the project using the namespace prefix `Imagin.Core.Colors`.
+Reference the project using the namespace prefix
+
+    Imagin.Core.Colors
