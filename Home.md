@@ -1,1 +1,1 @@
-Welcome to the Core.Color wiki!
+Welcome to the wiki!
